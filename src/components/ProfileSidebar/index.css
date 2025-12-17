@@ -1,0 +1,29 @@
+.profile-sidebar {
+  padding: 15px;
+  background-color: #f4f4f4;
+  border-radius: 5px;
+}
+
+.profile-sidebar img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
+
+.profile-sidebar h3 {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.profile-sidebar p {
+  font-size: 14px;
+  color: #777;
+}
+
+@media (min-width: 768px) {
+  .profile-sidebar {
+    width: 25%;
+    float: left;
+    margin-right: 20px;
+  }
+}

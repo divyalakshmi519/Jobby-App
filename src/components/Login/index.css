@@ -1,0 +1,93 @@
+.bg-container {
+  background-color: #121212;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.input-container {
+  background-color: #272727;
+  padding: 20px;
+}
+
+.login-logo-image {
+  width: 120px;
+  margin-bottom: 30px;
+}
+
+.label-item {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.input-box {
+  width: 100%;
+  max-width: 300px;
+  padding: 10px;
+  margin-bottom: 20px;
+  background-color: #2c2c2c;
+  color: #ffffff;
+  border: 1px solid #444;
+  border-radius: 5px;
+  outline: none;
+}
+
+.login-button {
+  background-color: #6366f1;
+  color: #ffffff;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+  width: 100%;
+  max-width: 300px;
+  margin-top: 10px;
+}
+
+.error-msg {
+  color: #ff0b37;
+  font-size: 12px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+@media screen and (max-width: 767px) {
+  .bg-container {
+    padding: 20px;
+  }
+
+  .login-logo-image {
+    width: 100px;
+  }
+
+  .input-box,
+  .login-button {
+    width: 100%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .bg-container {
+    padding: 40px;
+  }
+
+  .login-logo-image {
+    width: 150px;
+  }
+
+  .input-box {
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  .login-button {
+    font-size: 16px;
+    padding: 12px 24px;
+  }
+}
